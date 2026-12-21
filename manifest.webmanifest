@@ -1,0 +1,9 @@
+{
+  "name": "C50 Tracker",
+  "short_name": "C50",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f5",
+  "theme_color": "#146b50"
+}
